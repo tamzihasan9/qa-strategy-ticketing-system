@@ -1,0 +1,1 @@
+# qa-strategy-ticketing-system
